@@ -72,3 +72,9 @@ Seznam sestaven z kontextu, **není ověřený proti aktuálnímu Věstníku ÚN
 4. TZB-info — ČSN 73 4301 (2026-06): https://www.tzb-info.cz/normy/csn-73-4301-2026-06
 5. Náhled ČSN 73 4301, červen 2026, Normservis: https://www.normservis.cz/download/view/csn/73/523811/523811_nahled.pdf
 6. ČKAIT Z+i 2022-02 — Denní osvětlení obytných místností a požadavky norem: https://zpravy.ckait.cz/vydani/2022-02/denni-osvetleni-obytnych-mistnosti-a-pozadavky-norem/
+
+<!-- nerd:links -->
+## See also
+
+- [[PozadavkyNaVystavbu]]
+<!-- /nerd:links -->

@@ -1224,3 +1224,39 @@ Append-only record of what NERD did to this wiki, newest last.
 - pages: LAST_VERIFY=2026-12-19T12:40:00Z, Legislativa/DeleniPozemku/Index.md, Legislativa/DeleniPozemku/NezbytnaCestaASluzebnost.md, Legislativa/DeleniPozemku/Par216a217StavebnihoZakona.md, Legislativa/DeleniPozemku/PristupPriDeleni.md, Legislativa/DeleniPozemku/Vyhlaska146VymezovaniPozemku.md, Legislativa/DeleniPozemku/ZapisDeleniDoKatastru2027.md
 - chars: 0
 - run: 20261219T120508Z-e24b
+
+## [2026-12-19] ingest | Novinky a změny v českém stavebním zákoně (zák. č. 283/2021 Sb.) a prováděcích předpisech účinné od 1. 1. 2027
+
+- pages: Legislativa/Novela215-2026-PovolovaniRD.md, Legislativa/Vyhlaska97-2026.md, SOURCES_SKIPPED=1
+- chars: 23221
+- run: 20261219T180930Z-7b9a
+
+## [2026-12-19] ingest | Novinky a změny v českém stavebním zákoně (zák. č. 283/2021 Sb.) a prováděcích předpisech účinné od 1. 1. 2027
+
+- pages: Legislativa/Novela215-2026-PovolovaniRD.md
+- chars: 11988
+- run: 20261219T181513Z-11b6
+
+## [2026-12-19] review | Novinky a změny v českém stavebním zákoně (zák. č. 283/2021 Sb.) a prováděcích předpisech účinné od 1. 1. 2027
+
+- pages: LAST_VERIFY=2026-12-19T19:00:00Z, Legislativa/Novela215-2026-PovolovaniRD.md
+- chars: 0
+- run: 20261219T181957Z-d915
+
+## [2026-12-19] review | Novinky a změny v českém stavebním zákoně (zák. č. 283/2021 Sb.) a prováděcích předpisech účinné od 1. 1. 2027
+
+- pages: LAST_VERIFY=2026-12-19T19:30:00Z, Legislativa/Vyhlaska97-2026.md
+- chars: 0
+- run: 20261219T183026Z-2c23
+
+## [2026-12-19] review | Novinky a změny v českém stavebním zákoně (zák. č. 283/2021 Sb.) a prováděcích předpisech účinné od 1. 1. 2027
+
+- pages: LAST_VERIFY=2026-12-19T19:30:00Z, Legislativa/DeleniPozemku/Novela215-2026.md
+- chars: 0
+- run: 20261219T183306Z-c9cf
+
+## [2026-12-19] review | Novinky a změny v českém stavebním zákoně (zák. č. 283/2021 Sb.) a prováděcích předpisech účinné od 1. 1. 2027
+
+- pages: Legislativa/PozadavkyNaVystavbu.md
+- chars: 0
+- run: 20261219T183532Z-01ce

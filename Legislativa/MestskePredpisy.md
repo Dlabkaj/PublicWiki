@@ -48,3 +48,9 @@ U rodinných domů to bude většinou irelevantní (RD se staví hlavně mimo ta
 3. IPR Praha — Pražské stavební předpisy: https://iprpraha.cz/page/29
 4. StavbaWeb — Ostrava má vlastní stavební předpisy: https://www.stavbaweb.cz/zpravy/ostrava-ma-vlastni-stavebni-predpisy/
 5. ČKAIT Z+i 2025-03 — Jak se mění požadavky na výstavbu podle nového stavebního zákona: https://zpravy.ckait.cz/vydani/2025-03/jak-se-meni-pozadavky-na-vystavbu-podle-noveho-stavebniho-zakona/
+
+<!-- nerd:links -->
+## See also
+
+- [[PozadavkyNaVystavbu]]
+<!-- /nerd:links -->
