@@ -1206,3 +1206,21 @@ Append-only record of what NERD did to this wiki, newest last.
 - pages: Legislativa/PENB/NZU-2026-dotace-rodinne-domy.md, Vytapeni/Dotace.md
 - chars: 0
 - run: 20261117T164713Z-a5de
+
+## [2026-12-19] ingest | Dělení pozemku a přístup k pozemní komunikaci (ČR)
+
+- pages: Legislativa/DeleniPozemku/KatastralniVyhlaska357.md, Legislativa/DeleniPozemku/NezbytnaCestaASluzebnost.md, Legislativa/DeleniPozemku/Novela215-2026.md, Legislativa/DeleniPozemku/Par139a140VymezovaniPozemku.md, Legislativa/DeleniPozemku/Par216a217StavebnihoZakona.md, Legislativa/DeleniPozemku/PristupPriDeleni.md, Legislativa/DeleniPozemku/StavebniZakonPojmy.md, Legislativa/DeleniPozemku/Vyhlaska146VymezovaniPozemku.md, Legislativa/DeleniPozemku/ZakonOPozemnichKomunikacich.md, Legislativa/DeleniPozemku/ZapisDeleniDoKatastru2027.md
+- chars: 36000
+- run: 20261219T115712Z-080f
+
+## [2026-12-19] ingest | Dělení pozemku a přístup k pozemní komunikaci (ČR)
+
+- pages: Legislativa/DeleniPozemku/Index.md, Legislativa/DeleniPozemku/NezbytnaCestaASluzebnost.md, Legislativa/DeleniPozemku/Vyhlaska146VymezovaniPozemku.md, Legislativa/DeleniPozemku/ZakonOPozemnichKomunikacich.md
+- chars: 4487
+- run: 20261219T120311Z-1080
+
+## [2026-12-19] review | Dělení pozemku a přístup k pozemní komunikaci (ČR)
+
+- pages: LAST_VERIFY=2026-12-19T12:40:00Z, Legislativa/DeleniPozemku/Index.md, Legislativa/DeleniPozemku/NezbytnaCestaASluzebnost.md, Legislativa/DeleniPozemku/Par216a217StavebnihoZakona.md, Legislativa/DeleniPozemku/PristupPriDeleni.md, Legislativa/DeleniPozemku/Vyhlaska146VymezovaniPozemku.md, Legislativa/DeleniPozemku/ZapisDeleniDoKatastru2027.md
+- chars: 0
+- run: 20261219T120508Z-e24b
